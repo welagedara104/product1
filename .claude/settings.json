@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "mcp__Notion",
+      "mcp__fb250d99-a01a-4ecf-adfb-ad38cfcd0949",
       "mcp__claude-code-remote__send_message"
     ]
   }

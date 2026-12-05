@@ -1,0 +1,134 @@
+page_id	Views	Topic
+42df984c67858129b92cfa92654efe6b	163000	Personal finance & investing
+42df984c6785812d8923e8e374e1ad00	40000	Self-improvement / psychology / health
+42df984c6785812e8419d93eff952cb6	16000	Personal finance & investing
+42df984c6785812ebfe2d3dacb9edc97	17000	Personal finance & investing
+42df984c6785812f94a9f5f0fe6a6ccd	157000	Self-improvement / psychology / health
+42df984c67858130be4ee8b7adcd1bd5	24000	Business / sales / marketing
+42df984c6785813193d3d4cad3e43a8f	7600	Business / sales / marketing
+42df984c67858132a041ead479ac4d70	24000	Business / sales / marketing
+42df984c67858135af8ae41610b7b3af	116000	Business / sales / marketing
+42df984c678581388b3ce3b26592992e	191000	Self-improvement / psychology / health
+42df984c678581389491da1663d3d36f	122000	Personal finance & investing
+42df984c6785813a9762c5258011dd1d	28000	Self-improvement / psychology / health
+42df984c6785813dad1ff456eddbf3a3	9300	Business / sales / marketing
+42df984c6785813e8bcee816f99018b7	146000	Self-improvement / psychology / health
+42df984c6785813e9f58d396ff01a9e2	8900	Business / sales / marketing
+42df984c67858142b1f8dc1d4ab57300	6500	Business / sales / marketing
+42df984c67858144ac28ccbe8ef6b606	3300	Business / sales / marketing
+42df984c678581479791c795b4217a63	86000	Self-improvement / psychology / health
+42df984c67858149a692e04710e510fd	70000	Self-improvement / psychology / health
+42df984c6785814a8823c16ea5367cda	60000	Language / exams / career skills
+42df984c6785814aa96afb2600b2bfd6	71000	Self-improvement / psychology / health
+42df984c6785814c8475e68448e81323	97000	Self-improvement / psychology / health
+42df984c678581508b11e6af1411905a	21000	Self-improvement / psychology / health
+42df984c67858151a9d9f539e966e58f	26000	Self-improvement / psychology / health
+42df984c678581548154fff1368d1416	81000	Self-improvement / psychology / health
+42df984c678581558350f4984287d1e4	1300	Business / sales / marketing
+42df984c67858155851ad520d8dd08ae	19000	Business / sales / marketing
+42df984c67858158ab4dc265f8babdbb	30000	Self-improvement / psychology / health
+42df984c6785815994a7dfd35d95ac91	29000	Personal finance & investing
+42df984c6785815a9bbff0c5dc353bf1	4800	Business / sales / marketing
+42df984c6785815ba58ff709ec849884	5900	Case study / interview / guest
+42df984c6785815bb62cc58d58932ba9	11000	Case study / interview / guest
+42df984c6785815c86b3e5ca956a938a	24000	Personal finance & investing
+42df984c6785815c9479c89e784bd8c6	16000	Personal finance & investing
+42df984c6785815d9732f53a9c05ff1b	44000	Self-improvement / psychology / health
+42df984c6785815ea64dd382f756ce99	3800	Business / sales / marketing
+42df984c6785815f835af438462d706b	47000	Self-improvement / psychology / health
+42df984c6785815f8dcff6da5d6f4065	16000	Self-improvement / psychology / health
+42df984c6785815f95e8f48dcc28e9df	635000	Language / exams / career skills
+42df984c67858162bb38fdf8ae9debca	66000	Self-improvement / psychology / health
+42df984c6785816491f6f297fa90c722	34000	Personal finance & investing
+42df984c67858168a974f38b052ac41b	85000	Self-improvement / psychology / health
+42df984c67858169b813d8ece8c49d12	101000	Personal finance & investing
+42df984c6785816abb68fe7d4896473b	1900	Business / sales / marketing
+42df984c6785816fb0d3c6d8d5e77430	9600	Language / exams / career skills
+42df984c67858170b4f9e4bafac0ed2a	29000	Personal finance & investing
+42df984c67858173ba42ca118067f38d	26000	Self-improvement / psychology / health
+42df984c6785817985fffe06fa9390f5	2100	Case study / interview / guest
+42df984c67858179b85cfcc210118630	40000	Business idea series
+42df984c6785817f8feddf800d27fa25	201000	Personal finance & investing
+42df984c678581848976ddab91f0c339	6200	Business / sales / marketing
+42df984c67858184a77fef1aae024abc	33000	Language / exams / career skills
+42df984c67858185957bce4bfb0c714d	82000	Self-improvement / psychology / health
+42df984c67858186b404de3bf0666ecd	4200	Business / sales / marketing
+42df984c67858189a7e6fd398a0b2e13	29000	Business / sales / marketing
+42df984c6785818aa2c4d23dabd8fca9	5900	Self-improvement / psychology / health
+42df984c6785818b8e5cf7375ae2112e	60000	Self-improvement / psychology / health
+42df984c6785818b9c70ff8e145bae3b	31000	Self-improvement / psychology / health
+42df984c6785818db8c8cbdd059a5612	121000	Personal finance & investing
+42df984c6785818e849ee9b93187a511	9600	Language / exams / career skills
+42df984c67858193ad70eb0171a667bb	56000	Business idea series
+42df984c67858194bb82ff6ebe5c58d2	11000	Business idea series
+42df984c6785819682a2d7f854d87154	318000	Self-improvement / psychology / health
+42df984c678581968ebde05738c43af8	21000	Self-improvement / psychology / health
+42df984c67858196b51be3f040c1b7ff	32000	Case study / interview / guest
+42df984c6785819999edc37ebb36d778	9600	Case study / interview / guest
+42df984c6785819ca062d19d51afa06e	44000	Language / exams / career skills
+42df984c6785819db3f1c20b3d7dd069	339000	Personal finance & investing
+42df984c678581a0ab1df947728e6d64	9300	Personal finance & investing
+42df984c678581a1a0e3ee0e218b2ad0	28000	Language / exams / career skills
+42df984c678581a3a4a2e557fdcd634c	8000	Business / sales / marketing
+42df984c678581a49486f992f3196834	7400	Language / exams / career skills
+42df984c678581a69a85e0843bad74f5	58000	Personal finance & investing
+42df984c678581a8b82bc806e13a00da	24000	Business / sales / marketing
+42df984c678581a9af7cd05d787a39c4	25000	Self-improvement / psychology / health
+42df984c678581aa94e2c0193f622ab0	4700	Business / sales / marketing
+42df984c678581aaab52f8eb322f798b	19000	Business / sales / marketing
+42df984c678581aab9e3f9c00fc7231c	113000	Language / exams / career skills
+42df984c678581abb22fedd251813bd1	48000	Business / sales / marketing
+42df984c678581ad95c6d53ca767303b	69000	Personal finance & investing
+42df984c678581aea67fcb933e4952fd	139000	Self-improvement / psychology / health
+42df984c678581b089aaf576d7e9b5b5	44000	Self-improvement / psychology / health
+42df984c678581b08a84d1d6276e71aa	15000	Business / sales / marketing
+42df984c678581b39b74e97ae86f5d8b	27000	Self-improvement / psychology / health
+42df984c678581b7844df19f524f4560	23000	Self-improvement / psychology / health
+42df984c678581b796fffca929d2c489	64000	Self-improvement / psychology / health
+42df984c678581bfb4cccc1427cdf3b8	10000	Case study / interview / guest
+42df984c678581c1811ff50107f5df4a	25000	Personal finance & investing
+42df984c678581c28d9af959374e586a	21000	Self-improvement / psychology / health
+42df984c678581c29945fdf49141ebc7	7200	Business / sales / marketing
+42df984c678581c2b84ffcb0a3672a5a	45000	Personal finance & investing
+42df984c678581c2bfcbf55c73c53692	6900	Business / sales / marketing
+42df984c678581c58c3ee6864bccd805	5500	Business / sales / marketing
+42df984c678581c5af28e1a249358b0a	20000	Language / exams / career skills
+42df984c678581c8a0eadffa75aa088a	9500	Business idea series
+42df984c678581c99be8de41798bebcb	51000	Case study / interview / guest
+42df984c678581c9bde2cebaaee0fa50	14000	Business / sales / marketing
+42df984c678581c9be4bc1d42d2a28a0	6300	Case study / interview / guest
+42df984c678581ca9c9decb4afd3bdf5	272000	Self-improvement / psychology / health
+42df984c678581cda7e3fb379712b829	17000	Business / sales / marketing
+42df984c678581cdb067dcf9adf1da0e	16000	Language / exams / career skills
+42df984c678581ce824bf5bcd83a59a6	12000	Case study / interview / guest
+42df984c678581cea848f1a0f0d5845f	16000	Self-improvement / psychology / health
+42df984c678581d28832f55896ff0658	62000	Self-improvement / psychology / health
+42df984c678581d292b2c05af2ca50cc	15000	Business / sales / marketing
+42df984c678581d2a8e3e0fd21dcf788	9600	Business idea series
+42df984c678581d48ff0d30f258d18d9	7000	Language / exams / career skills
+42df984c678581d4b882f5b3507c89e6	4700	Language / exams / career skills
+42df984c678581d5af8ec2fc637f1908	21000	Case study / interview / guest
+42df984c678581d68cbff42031a7fba3	29000	Self-improvement / psychology / health
+42df984c678581d68f09cd57d75191ac	28000	Personal finance & investing
+42df984c678581d6b85fff9983d88fdf	62000	Case study / interview / guest
+42df984c678581d79b43cf18ea281af8	12000	Business idea series
+42df984c678581d79fd0fd4935dfbf4b	139000	Self-improvement / psychology / health
+42df984c678581d7ad6fc737f953cbec	46000	Case study / interview / guest
+42df984c678581d8a29fc4e2cbb9d334	23000	Personal finance & investing
+42df984c678581d8a5dbf94ee18e9002	31000	Personal finance & investing
+42df984c678581d9afa2c99f38d8274a	135000	Self-improvement / psychology / health
+42df984c678581dea7bfd2b0c857d2d8	35000	Business idea series
+42df984c678581e2975dc705a1eb0f3c	31000	Self-improvement / psychology / health
+42df984c678581e298e9ff933da7d6f8	6500	Business / sales / marketing
+42df984c678581e59d73cfad9f75d8d5	21000	Business / sales / marketing
+42df984c678581e6b491d9ff8da3a757	23000	Self-improvement / psychology / health
+42df984c678581e79e0ae8cf947ae090	53000	Self-improvement / psychology / health
+42df984c678581f08351ef166695dfde	3400	Business / sales / marketing
+42df984c678581f89e81f7f4f783b536	7700	Business / sales / marketing
+42df984c678581f99846d2b1ecb5b449	58000	Self-improvement / psychology / health
+42df984c678581fa86edc788a53205b5	282000	Language / exams / career skills
+42df984c678581fab453c9358de564cf	271000	Personal finance & investing
+42df984c678581fda135e1f2c5a6754b	21000	Business idea series
+42df984c678581fdac23c102415f3228	3600	Business idea series
+42df984c678581feb7bce3ac9b5a0683	28000	Language / exams / career skills
+42df984c678581ff9ce9e060aa821e5a	42000	Personal finance & investing

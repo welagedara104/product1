@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Notion"
+      "mcp__Notion",
+      "mcp__claude-code-remote__send_message"
     ]
   }
 }

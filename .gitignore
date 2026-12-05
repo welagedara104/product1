@@ -46,3 +46,6 @@ next-env.d.ts
 
 # Phase 1 local audit store / captures / published reports
 /.data/
+
+# Claude Code local settings
+.claude/settings.local.json
